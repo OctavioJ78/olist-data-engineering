@@ -21,3 +21,6 @@ venv/
 
 # Windows
 Thumbs.db
+
+# Data files
+data/
